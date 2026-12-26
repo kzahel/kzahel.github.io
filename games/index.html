@@ -7,55 +7,49 @@
 <style>
 * { margin: 0; padding: 0; box-sizing: border-box; }
 body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif; background: #1a1a2e; color: #eee; padding: 2rem; }
-h1 { text-align: center; margin-bottom: 2rem; font-size: 2rem; }
+h1 { text-align: center; margin-bottom: 0.75rem; font-size: 2rem; }
+.nav { display: flex; justify-content: center; gap: 0.75rem; flex-wrap: wrap; margin-bottom: 2rem; }
+.nav a { color: #cbd5ff; text-decoration: none; background: #16213e; padding: 0.45rem 1rem; border-radius: 999px; font-size: 0.9rem; font-weight: 500; border: 1px solid rgba(255, 255, 255, 0.08); transition: background 0.2s, transform 0.2s; }
+.nav a:hover { background: #1f2f57; transform: translateY(-1px); }
+h2 { text-align: center; margin: 3rem 0 0.5rem; font-size: 1.5rem; }
+.section-sub { text-align: center; color: #aaa; font-size: 0.95rem; margin-bottom: 1.5rem; }
 .grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(300px, 1fr)); gap: 1.5rem; max-width: 1200px; margin: 0 auto; }
 .card { background: #16213e; border-radius: 12px; overflow: hidden; transition: transform 0.2s; }
 .card:hover { transform: translateY(-4px); }
 .card a { text-decoration: none; color: inherit; display: block; }
-.card img { width: 100%; aspect-ratio: 16/9; object-fit: cover; display: block; }
-.card .name { padding: 0.75rem 1rem; font-size: 1.1rem; font-weight: 600; }
-.card .desc { padding: 0 1rem 0.75rem; font-size: 0.85rem; color: #aaa; }
+.card img { width: 100%; aspect-ratio: 16/9; object-fit: cover; display: block; background: #0f172a; }
+.card .name { padding: 0.75rem 1rem 0.25rem; font-size: 1.1rem; font-weight: 600; }
+.card .desc { padding: 0 1rem 0.85rem; font-size: 0.85rem; color: #aaa; line-height: 1.35; }
 </style>
 </head>
 <body>
 <h1>Kyle's Games</h1>
-<div class="grid">
+<nav class="nav" aria-label="Game sections">
+  <a href="#games">All Games</a>
+  <a href="#funsounds-mini-games">Funsounds Mini-Games</a>
+</nav>
+
+<div id="games" class="grid">
 
 <div class="card">
-  <a href="https://physbox4.kzahel.com/">
-    <img src="screenshots/physbox4.png" alt="PhysBox 4">
-    <div class="name">PhysBox 4</div>
-    <div class="desc">GPU-resident WebGPU physics sandbox built with shared Rust and WGSL</div>
+  <a href="https://blockfun.kzahel.com/">
+    <img src="screenshots/blockfun.png" alt="Blockfun">
+    <div class="name">Blockfun</div>
+    <div class="desc">Voxel sandbox for kids and parent co-op: dig tunnels, fly around, and build</div>
   </a>
 </div>
 
 <div class="card">
-  <a href="https://kzahel.com/physbox">
-    <img src="screenshots/physbox3.png" alt="physbox3">
-    <div class="name">Physbox 3</div>
-    <div class="desc">Physics sandbox using a custom Box2D3 WASM fork with liquid support</div>
-  </a>
-</div>
-
-<div class="card">
-  <a href="/physbox2/">
-    <img src="screenshots/physbox2.png" alt="physbox2">
-    <div class="name">Physbox 2</div>
-    <div class="desc">Planck.js physics sandbox with joints, ropes, and destruction</div>
-  </a>
-</div>
-
-<div class="card">
-  <a href="/physbox-matter/">
-    <img src="screenshots/physbox.png" alt="PhysBox Matter">
-    <div class="name">PhysBox Matter</div>
-    <div class="desc">Browser physics sandbox built with Matter.js</div>
+  <a href="https://solarfun.graehlarts.com/">
+    <img src="screenshots/funsolar.png" alt="Fun Solar">
+    <div class="name">Fun Solar</div>
+    <div class="desc">Walk and jump between little 3D planets, fly rockets, collect gems, talk to aliens, and visit the Space Shop</div>
   </a>
 </div>
 
 <div class="card">
   <a href="/tilefun/">
-    <img src="screenshots/tilefun.png" alt="tilefun">
+    <img src="screenshots/tilefun.png" alt="Tilefun">
     <div class="name">Tilefun</div>
     <div class="desc">Mario Maker meets Zelda, for little kids</div>
   </a>
@@ -65,13 +59,77 @@ h1 { text-align: center; margin-bottom: 2rem; font-size: 2rem; }
   <a href="/Funsounds/">
     <img src="screenshots/Funsounds.png" alt="Funsounds">
     <div class="name">Funsounds</div>
-    <div class="desc">Fun sounds for toddlers</div>
+    <div class="desc">Kids' mini-game arcade: Buddies, Barrel Hop, Train Builder, Farm, Flying Comets, Uno, and more</div>
+  </a>
+</div>
+
+<div class="card">
+  <a href="/kidmidi/">
+    <img src="screenshots/kidmidi.png" alt="Kidmidi">
+    <div class="name">Kidmidi</div>
+    <div class="desc">A patient piano playground for kids and parents with melodies, free play, and MIDI support</div>
+  </a>
+</div>
+
+<div class="card">
+  <a href="/fundrive/">
+    <img src="screenshots/fundrive.png" alt="FunDrive">
+    <div class="name">FunDrive</div>
+    <div class="desc">Side-scrolling physics driving game inspired by Hill Climb Racing</div>
+  </a>
+</div>
+
+<div class="card">
+  <a href="https://flown.kzahel.com/">
+    <img src="screenshots/flown.png" alt="Flown" loading="lazy">
+    <div class="name">Flown</div>
+    <div class="desc">High-speed arcade anti-gravity racer inspired by SNES F-Zero</div>
+  </a>
+</div>
+
+<div class="card">
+  <a href="/physbox/">
+    <img src="screenshots/physbox5.png" alt="PhysBox WebGPU" loading="lazy">
+    <div class="name">PhysBox (WebGPU)</div>
+    <div class="desc">Unified GPU-resident 2D rigid-body and water physics showcase in WebGPU</div>
+  </a>
+</div>
+
+<div class="card">
+  <a href="https://physbox4.kzahel.com/">
+    <img src="screenshots/physbox4.png" alt="PhysBox 4" loading="lazy">
+    <div class="name">PhysBox 4</div>
+    <div class="desc">GPU-resident WebGPU physics sandbox built with shared Rust and WGSL</div>
+  </a>
+</div>
+
+<div class="card">
+  <a href="https://kzahel.com/physbox">
+    <img src="screenshots/physbox3.png" alt="Physbox 3" loading="lazy">
+    <div class="name">Physbox 3</div>
+    <div class="desc">Physics sandbox using a custom Box2D3 WASM fork with liquid support</div>
+  </a>
+</div>
+
+<div class="card">
+  <a href="/physbox2/">
+    <img src="screenshots/physbox2.png" alt="Physbox 2" loading="lazy">
+    <div class="name">Physbox 2</div>
+    <div class="desc">Planck.js physics sandbox with joints, ropes, and destruction</div>
+  </a>
+</div>
+
+<div class="card">
+  <a href="/physbox-matter/">
+    <img src="screenshots/physbox.png" alt="PhysBox Matter" loading="lazy">
+    <div class="name">PhysBox Matter</div>
+    <div class="desc">Browser physics sandbox built with Matter.js</div>
   </a>
 </div>
 
 <div class="card">
   <a href="/funcircles/">
-    <img src="screenshots/funcircles.png" alt="funcircles">
+    <img src="screenshots/funcircles.png" alt="Funcircles" loading="lazy">
     <div class="name">Funcircles</div>
     <div class="desc">Circles game</div>
   </a>
@@ -79,7 +137,7 @@ h1 { text-align: center; margin-bottom: 2rem; font-size: 2rem; }
 
 <div class="card">
   <a href="/stunts/">
-    <img src="screenshots/stunts.png" alt="stunts">
+    <img src="screenshots/stunts.png" alt="Stunts" loading="lazy">
     <div class="name">Stunts</div>
     <div class="desc">Stunts inspired game</div>
   </a>
@@ -87,7 +145,7 @@ h1 { text-align: center; margin-bottom: 2rem; font-size: 2rem; }
 
 <div class="card">
   <a href="/cargame/">
-    <img src="screenshots/cargame.png" alt="cargame">
+    <img src="screenshots/cargame.png" alt="Cargame" loading="lazy">
     <div class="name">Cargame</div>
     <div class="desc">Silly top down track racing game</div>
   </a>
@@ -95,7 +153,7 @@ h1 { text-align: center; margin-bottom: 2rem; font-size: 2rem; }
 
 <div class="card">
   <a href="/holegame/">
-    <img src="screenshots/holegame.png" alt="holegame">
+    <img src="screenshots/holegame.png" alt="Holegame" loading="lazy">
     <div class="name">Holegame</div>
     <div class="desc">Donut County demo clone</div>
   </a>
@@ -103,7 +161,7 @@ h1 { text-align: center; margin-bottom: 2rem; font-size: 2rem; }
 
 <div class="card">
   <a href="/hideandseek/">
-    <img src="screenshots/hideandseek.png" alt="hideandseek">
+    <img src="screenshots/hideandseek.png" alt="Hide and Seek" loading="lazy">
     <div class="name">Hide and Seek</div>
     <div class="desc">Hide and seek game</div>
   </a>
@@ -111,7 +169,7 @@ h1 { text-align: center; margin-bottom: 2rem; font-size: 2rem; }
 
 <div class="card">
   <a href="/solarsystem/">
-    <img src="screenshots/solarsystem.png" alt="solarsystem">
+    <img src="screenshots/solarsystem.png" alt="Solar System" loading="lazy">
     <div class="name">Solar System</div>
     <div class="desc">Simple solar system simulation</div>
   </a>
@@ -119,9 +177,103 @@ h1 { text-align: center; margin-bottom: 2rem; font-size: 2rem; }
 
 <div class="card">
   <a href="/cards/">
-    <img src="screenshots/cards.png" alt="cards">
+    <img src="screenshots/cards.png" alt="Cards (Set)" loading="lazy">
     <div class="name">Cards (Set)</div>
     <div class="desc">Set card game</div>
+  </a>
+</div>
+
+</div>
+
+<h2 id="funsounds-mini-games">Funsounds Mini-Games</h2>
+<p class="section-sub">Deep links straight into each mini-game inside <a href="/Funsounds/" style="color:#93c5fd;">Funsounds</a></p>
+<div class="grid">
+
+<div class="card">
+  <a href="/Funsounds/?game=buddy">
+    <img src="screenshots/funsounds-buddies.png" alt="Funsounds: Buddies" loading="lazy">
+    <div class="name">Buddies</div>
+    <div class="desc">Explore 12 connected worlds with buddies — Moon Base, Volcano World, Dino Jungle, Candy Clouds, Toy Room, and more</div>
+  </a>
+</div>
+
+<div class="card">
+  <a href="/Funsounds/?game=wedding">
+    <img src="screenshots/funsounds-wedding.png" alt="Funsounds: Buddy Wedding" loading="lazy">
+    <div class="name">Buddy Wedding</div>
+    <div class="desc">Explore the buddy worlds together and find your wedding partner</div>
+  </a>
+</div>
+
+<div class="card">
+  <a href="/Funsounds/?game=jumper&amp;mode=easy">
+    <img src="screenshots/funsounds-barrelhop.png" alt="Funsounds: Barrel Hop" loading="lazy">
+    <div class="name">Barrel Hop</div>
+    <div class="desc">Jump over rolling barrels and munch snacks along the way</div>
+  </a>
+</div>
+
+<div class="card">
+  <a href="/Funsounds/?game=comets">
+    <img src="screenshots/funsounds-comets.png" alt="Funsounds: Flying Comets" loading="lazy">
+    <div class="name">Flying Comets</div>
+    <div class="desc">Dodge comets and rescue flying cats across the starry sky</div>
+  </a>
+</div>
+
+<div class="card">
+  <a href="/Funsounds/?game=train">
+    <img src="screenshots/funsounds-train.png" alt="Funsounds: Train Builder" loading="lazy">
+    <div class="name">Train Builder</div>
+    <div class="desc">Lay tracks, tunnels, and bridges and place trains and farm animals</div>
+  </a>
+</div>
+
+<div class="card">
+  <a href="/Funsounds/?game=farm">
+    <img src="screenshots/funsounds-farm.png" alt="Funsounds: Farm" loading="lazy">
+    <div class="name">Farm</div>
+    <div class="desc">Plant seeds, grow seasonal crops, and tend your cozy farm</div>
+  </a>
+</div>
+
+<div class="card">
+  <a href="/Funsounds/?game=qbert">
+    <img src="screenshots/funsounds-qbert.png" alt="Funsounds: Q*bert" loading="lazy">
+    <div class="name">Q*bert</div>
+    <div class="desc">Hop across the isometric pyramid to light up every cube</div>
+  </a>
+</div>
+
+<div class="card">
+  <a href="/Funsounds/?game=memory">
+    <img src="screenshots/funsounds-memory.png" alt="Funsounds: Memory Game" loading="lazy">
+    <div class="name">Memory Game</div>
+    <div class="desc">Flip cards to match emoji pairs solo or with 2 players</div>
+  </a>
+</div>
+
+<div class="card">
+  <a href="/Funsounds/?game=uno">
+    <img src="screenshots/funsounds-uno.png" alt="Funsounds: Uno" loading="lazy">
+    <div class="name">Uno</div>
+    <div class="desc">Classic or emoji Uno against AI opponents</div>
+  </a>
+</div>
+
+<div class="card">
+  <a href="/Funsounds/?game=freeplay">
+    <img src="screenshots/funsounds-freeplay.png" alt="Funsounds: Free Play" loading="lazy">
+    <div class="name">Free Play</div>
+    <div class="desc">Tap or press keys to discover animals, letters, colors, numbers, and sounds</div>
+  </a>
+</div>
+
+<div class="card">
+  <a href="/Funsounds/?game=quiz">
+    <img src="screenshots/funsounds-quiz.png" alt="Funsounds: Quiz" loading="lazy">
+    <div class="name">Quiz</div>
+    <div class="desc">Listen to clues and sounds and pick the matching picture to earn stars</div>
   </a>
 </div>
 
